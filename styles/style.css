@@ -52,6 +52,7 @@
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  font-style: normal;
 }
 
 .cover {
@@ -155,22 +156,19 @@
   margin: 0;
   padding: 0 40px 50px;
   color: #ffffff; /* белый текст */
-
-
 }
 
-  .lots__card-list {
+.lots__card-list {
   background-size: cover;
   background-position: center;
   list-style: none;
   padding: 0;
-  margin:0;
+  margin: 0;
   display: flex;
   gap: 25px;
   flex-wrap: wrap;
   margin-top: 27px;
-
-  }
+}
 
 .lots__card-list-item {
   width: 334px;
@@ -180,7 +178,6 @@
   height: 100%;
   display: block;
   text-decoration: none;
-
 }
 
 .card_type_film {
@@ -192,7 +189,6 @@
   flex-direction: column;
   position: relative;
   z-index: 2;
-
 }
 
 .card_type_book {
@@ -204,7 +200,6 @@
   flex-direction: column;
   position: relative;
   z-index: 2;
-
 }
 
 .card_type_picture {
@@ -216,7 +211,6 @@
   flex-direction: column;
   position: relative;
   z-index: 2;
-
 }
 
 .lots {
@@ -225,8 +219,8 @@
   margin-right: 24px;
 }
 .lots__look-more-link {
-  display: block;              /* чтобы был отступ сверху и ссылка была на новой строке */
-  margin-top: 30px;            /* отступ от карточек */
+  display: block; /* чтобы был отступ сверху и ссылка была на новой строке */
+  margin-top: 30px; /* отступ от карточек */
   font-size: 20px;
   text-decoration: underline;
   color: #000;
@@ -246,37 +240,76 @@
   display: flex; /* для центрирования */
   align-items: center; /* вертикальное выравнивание */
   justify-content: center; /* горизонтальное выравнивание */
- }
+}
 
 .about__logo-image {
-width: 148px;
-height: 114px;
+  width: 148px;
+  height: 114px;
 }
 .about__title {
   margin: 0;
   width: 291px;
   height: 47px;
   padding-top: 3px;
-  color: #000;; /* черный текст */
+  color: #000; /* черный текст */
   font-weight: 700;
   font-size: 40px;
   line-height: 100%;
   text-transform: uppercase;
   white-space: nowrap;
   padding-bottom: 107px;
-
 }
 .about__text {
-display: flex;
-flex-direction: column;
-gap: 24px;
-text-align: justify;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: justify;
 }
 .footer {
-  display: grid;                    /* Включаем Grid */
+  display: grid; /* Включаем Grid */
   grid-template-columns: 1fr 1fr 1fr; /* Три колонки равной ширины */
-  gap: 30px;                       /* Отступ между колонками */
-  padding: 40px 20px;             /* Внешние отступы футера */
+  gap: 30px; /* Отступ между колонками */
+  padding: 40px 20px; /* Внешние отступы футера */
 }
 
+.footer__address {
+  align-items: start;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  line-height: 24.3px;
+  width: 264.57;
+  height: 98px;
+  left: 50px;
+  font-style: normal;
+}
+
+.footer__menu-list {
+  list-style: none; /* убрать точки-маркеры списка */
+  padding: 0;
+  margin: 0;
+  display: flex;
+  width: 163.9px;
+  height: 64px;
+  padding-top: 1px;
+  left: 468.6px;
+  flex-direction: column; /* ссылки друг под другом */
+  align-items: center; /* по центру */
+}
+
+.footer__menu-link_active {
+  text-decoration: none;
+}
+.footer__social-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  width: 240px;
+  height: 48px;
+  padding-top: 1px;
+  left: 810px;
+  gap: 48px; /* расстояние между иконками */
+  justify-self: end; /* прижать весь блок к правому краю */
 }
