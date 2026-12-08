@@ -1,3 +1,6 @@
+* {
+  box-sizing: border-box;
+}
 .header {
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
@@ -55,6 +58,11 @@
   font-style: normal;
 }
 
+.body {
+  margin: 0;
+  font-family: Raleway, sans-serif;
+}
+
 .cover {
   background-image: url("../images/cover.jpg");
   margin-bottom: 180px;
@@ -97,8 +105,6 @@
   line-height: 28px;
   align-items: center;
   text-transform: uppercase;
-  gap: 20px;
-  color: white;
   word-spacing: 10px;
 }
 .aligned-text {
@@ -114,16 +120,13 @@
 }
 
 .btn {
-  border: none; /* убираем рамку */
+  border: none;
   background: transparent; /* делаем фон прозрачным */
-  padding: 0; /* убираем внутренние отступы */
   margin: 0; /* убираем внешние отступы */
   font: inherit; /* наследуем шрифт у родителя (чтобы не было жирного по умолчанию) */
   cursor: pointer; /* оставляем курсор «рука», чтобы было понятно, что кнопка кликабельна */
   border: 1px solid #ffffff; /* белая рамка */
   padding: 12px 24px; /* внутренние отступы */
-  border-radius: 4px; /* скругление углов */
-  color: #ffffff; /* белый текст */
   text-transform: uppercase; /* заглавные буквы */
   font-size: 16px;
 }
@@ -131,16 +134,14 @@
   justify-content: space-between;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
   height: 100%;
   position: relative;
-  background-size: cover;
   background-position: center;
 }
 .card__title {
   margin: 0;
   padding: 50px 40px;
-  padding-left: 40px;
+  padding-left:40;
   color: #ffffff; /* белый текст */
   font-weight: 700;
   font-size: 22px;
@@ -159,11 +160,11 @@
 }
 
 .lots__card-list {
+  margin: 0;
+  padding: 0;
   background-size: cover;
   background-position: center;
   list-style: none;
-  padding: 0;
-  margin: 0;
   display: flex;
   gap: 25px;
   flex-wrap: wrap;
@@ -279,7 +280,7 @@
   margin: 0;
   padding: 0;
   line-height: 24.3px;
-  width: 264.57;
+  width: 264.57px;ее
   height: 98px;
   left: 50px;
   font-style: normal;
@@ -303,8 +304,8 @@
 }
 .footer__social-list {
   list-style: none;
-  padding: 0;
   margin: 0;
+  padding: 0;
   display: flex;
   width: 240px;
   height: 48px;
