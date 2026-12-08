@@ -1,11 +1,12 @@
-* {
-  box-sizing: border-box;
-}
+
 .header {
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
   align-items: center;
-  padding: 16px 8px;
+  padding-top: 92px;
+  padding-bottom: 96px;
+  padding-left: 50px;
+  padding-right: 50px;
 }
 
 .header__nav {
@@ -58,11 +59,6 @@
   font-style: normal;
 }
 
-.body {
-  margin: 0;
-  font-family: Raleway, sans-serif;
-}
-
 .cover {
   background-image: url("../images/cover.jpg");
   margin-bottom: 180px;
@@ -87,7 +83,6 @@
 .cover__title {
   text-transform: uppercase;
   font-size: 100px;
-  font-family: Raleway;
   font-weight: 700;
   color: #ffffff;
   position: relative;
@@ -241,6 +236,10 @@
   display: flex; /* для центрирования */
   align-items: center; /* вертикальное выравнивание */
   justify-content: center; /* горизонтальное выравнивание */
+  padding-top: 35px;
+  padding-bottom: 320px;
+  padding-left: 47px;
+  padding-right: 765px;
 }
 
 .about__logo-image {
@@ -270,7 +269,9 @@
   display: grid; /* Включаем Grid */
   grid-template-columns: 1fr 1fr 1fr; /* Три колонки равной ширины */
   gap: 30px; /* Отступ между колонками */
-  padding: 40px 20px; /* Внешние отступы футера */
+  padding-bottom:  82px;
+  padding-left: 50px;
+  padding-right: 50px;
 }
 
 .footer__address {
@@ -280,7 +281,7 @@
   margin: 0;
   padding: 0;
   line-height: 24.3px;
-  width: 264.57px;ее
+  width: 264.57px;
   height: 98px;
   left: 50px;
   font-style: normal;
