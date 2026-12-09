@@ -60,12 +60,15 @@
 }
 
 .cover {
+  width: 100%;
   background-image: url("../images/cover.jpg");
   margin-bottom: 180px;
   min-height: 757px;
   position: relative;
   background-size: cover;
-  background-position: center;
+  background-repeat: no-repeat;
+  background-position:  center;
+  background-size: cover;
   display: flex;
   flex-direction: column;
   justify-content: space-between; /* заголовок вверх, описание вниз */
@@ -93,6 +96,10 @@
   margin-bottom: 207px;
   margin-left:50px;
   margin-right: 50 px;
+}
+
+.aligned-text {
+  display: block;
 }
 .description {
   display: flex;
@@ -233,24 +240,33 @@
   margin-bottom: 180px;
   padding-top: 35px;
   padding-left: 47px;
-  padding-right: 24px;
-
+  margin-right: 24px;
+  margin-left: 24px;
 }
 
-.about__logo {
+.about-column--left {
   width: 240px; /* фиксированная ширина */
   height: 240px; /* фиксированная высота (равна ширине) */
-  background-color: #000; /* чёрный фон */
-  border-radius: 50%; /* делает контейнер круглым */
   display: flex; /* для центрирования */
   align-items: center; /* вертикальное выравнивание */
   justify-content: center; /* горизонтальное выравнивание */
-
+   background-color: #000; /* чёрный фон */
+  border-radius: 50%; /* делает контейнер круглым *//
 }
 
 .about__logo-image {
   width: 148px;
   height: 114px;
+}
+
+.about-column--right {
+
+  padding-top: 133px;
+   padding-bottom: 13px;
+  width: 693px;
+  height: 449px;
+
+
 }
 .about__title {
   margin: 0;
@@ -270,6 +286,12 @@
   flex-direction: column;
   gap: 24px;
   text-align: justify;
+  width: 693px;
+  height: 312px;
+  background-size: cover;
+  background-position: center right;
+  padding-top: 100px;
+
 }
 .footer {
   display: grid; /* Включаем Grid */
