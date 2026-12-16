@@ -46,8 +46,8 @@
 
 .header__logo-image {
   display: block;
-  max-width: 100%;
-  width: 100%;
+  width: 148px;
+  height: 105px;
 }
 
 .header__address {
