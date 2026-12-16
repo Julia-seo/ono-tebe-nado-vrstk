@@ -16,7 +16,7 @@
 .header__links-list {
   display: flex;
   gap: 13px;
-  list-style: none;
+  list-style: circle;
   padding: 0;
   margin: 0;
 }
@@ -60,83 +60,94 @@
 }
 
 .cover {
-  width: 100%;
-  background-image: url("../images/cover.jpg");
-  margin-bottom: 180px;
-  min-height: 757px;
   position: relative;
+  min-height: 757px;
+  background-image: url("../images/cover.jpg");
   background-size: cover;
-  background-repeat: no-repeat;
   background-position:  center;
-  background-size: cover;
+  margin-bottom: 180px;
   display: flex;
   flex-direction: column;
   justify-content: space-between; /* заголовок вверх, описание вниз */
   padding: 165px 50px 50px; /* отступы под макет */
+
+
 }
 .overlay {
   position: absolute; /* накладывается поверх родителя */
   top: 0;
-  left: 0; /* занимает всю площадь родителя */
+  left: 0;
   width: 100%;
   height: 100%;
   background-color: rgba(0, 0, 0, 0.5); /* чёрный, 50 % прозрачности */
   z-index: 1; /* лежит под контентом, но поверх фона */
 }
 .cover__title {
-  text-transform: uppercase;
-  font-size: 100px;
-  font-weight: 700;
-  color: #ffffff;
-  position: relative;
-  z-index: 2;
-  margin: 0;
-  line-height: 1.15;
-  margin-top: 165px;
-  margin-bottom: 207px;
-  margin-left:50px;
-  margin-right: 50 px;
-}
-
-.aligned-text {
-  display: block;
-}
-.description {
   display: flex;
-  justify-content: space-between; /* Разносит элементы по краям */
-  gap: 20px;
-  position: relative;
+  flex-direction: column;      /* Слова друг под другом */
+  align-items: stretch;        /* Растягиваем все строки на всю ширину */
+  gap: 20px;                   /* Расстояние между словами (вместо margin) */
   z-index: 2;
-  font-size: 22px;
-  color: #ffffff;
-  line-height: 28px;
-  align-items: center;
+  color: #ffffff;              /* Цвет задаем родителю, чтобы не дублировать */
   text-transform: uppercase;
-  word-spacing: 10px;
-}
-.aligned-text {
-  display: block; /* каждое слово — с новой строки */
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 100px;
+  line-height: 1;
+  letter-spacing: 0.3em;
+  white-space: nowrap;        /* Чтобы слова не переносились внутри себя */
 }
 
-.aligned-text_center {
+
+.title-part {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.title-part_left {
+text-align: left;
+}
+
+.title-part_center {
   text-align: center;
-}
+  }
 
-.aligned-text_right {
+.title-part_right {
   text-align: right;
 }
 
-.btn {
-  border: none;
-  background: transparent; /* делаем фон прозрачным */
-  margin: 0; /* убираем внешние отступы */
-  font: inherit; /* наследуем шрифт у родителя (чтобы не было жирного по умолчанию) */
-  cursor: pointer; /* оставляем курсор «рука», чтобы было понятно, что кнопка кликабельна */
-  border: 1px solid #ffffff; /* белая рамка */
-  padding: 12px 24px; /* внутренние отступы */
-  text-transform: uppercase; /* заглавные буквы */
-  font-size: 16px;
+.cover__description {
+  display: flex;           /* Включаем гибкое расположение */
+  align-items: center;
+  justify-content: space-between; /* Задаем расстояние между текстом и кнопкой */
+  width: 100%;
+  position: relative;
+  z-index: 2;
+
 }
+
+.cover__description-text {
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #ffffff;
+  margin: 0;
+  text-transform: uppercase; /* заглавные буквы */
+  white-space: nowrap;
+
+}
+
+.bet-button {
+  border: 1px solid #ffffff;
+  background: transparent;
+  color: #ffffff;
+  padding: 12px 24px;
+  font-size: 22px;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+
 .card {
   justify-content: space-between;
   display: flex;
@@ -144,11 +155,11 @@
   height: 100%;
   position: relative;
   background-position: center;
+  background-size: cover;
 }
 .card__title {
   margin: 0;
   padding: 50px 40px;
-  padding-left:40;
   color: #ffffff; /* белый текст */
   font-weight: 700;
   font-size: 22px;
@@ -156,6 +167,7 @@
   z-index: 2;
   position: relative;
   text-decoration: underline;
+  text-transform: uppercase;
 }
 
 .card__text {
@@ -164,18 +176,16 @@
   margin: 0;
   padding: 0 40px 50px;
   color: #ffffff; /* белый текст */
+  font-size: 20px;
 }
 
 .lots__card-list {
-  margin: 0;
-  padding: 0;
-  background-size: cover;
-  background-position: center;
+   padding: 0;
   list-style: none;
   display: flex;
   gap: 25px;
   flex-wrap: wrap;
-  margin-top: 27px;
+  margin: 27px 0 0;
 }
 
 .lots__card-list-item {
@@ -190,41 +200,29 @@
 
 .card_type_film {
   background-image: url("../images/card-lot-01.jpg");
-  background-size: cover;
-  background-position: center;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  z-index: 2;
+
 }
 
 .card_type_book {
   background-image: url("../images/card-lot-02.jpg");
-  background-size: cover;
-  background-position: center;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  z-index: 2;
+
 }
 
 .card_type_picture {
   background-image: url("../images/card-lot-03.jpg");
-  background-size: cover;
-  background-position: center;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  z-index: 2;
 }
 
 .lots {
+  margin-top: 180px;
   margin-bottom: 120px;
   margin-left: 24px;
   margin-right: 24px;
+}
+
+.lots__heading {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 27px;
 }
 .lots__look-more-link {
   display: block; /* чтобы был отступ сверху и ссылка была на новой строке */
@@ -237,11 +235,9 @@
 .about {
   display: grid;
   grid-template-columns: 334px 1fr;
-  margin-bottom: 180px;
-  padding-top: 35px;
-  padding-left: 47px;
-  margin-right: 24px;
-  margin-left: 24px;
+  gap: 25px;
+  align-items: start;
+  margin: 0 24px 180px;
 }
 
 .about-column--left {
@@ -250,8 +246,8 @@
   display: flex; /* для центрирования */
   align-items: center; /* вертикальное выравнивание */
   justify-content: center; /* горизонтальное выравнивание */
-   background-color: #000; /* чёрный фон */
-  border-radius: 50%; /* делает контейнер круглым *//
+  background-color: #000; /* чёрный фон */
+  border-radius: 50%; /* делает контейнер круглым */
 }
 
 .about__logo-image {
@@ -260,46 +256,38 @@
 }
 
 .about-column--right {
-
-  padding-top: 133px;
-   padding-bottom: 13px;
-  width: 693px;
-  height: 449px;
-
-
+  display: flex;
+  flex-direction: column;    /* заголовок сверху, текст под ним */
+  gap: 100px;                /* зазор между заголовком и текстом */
 }
+
 .about__title {
-  margin: 0;
-  width: 291px;
-  height: 47px;
-  padding-top: 3px;
-  color: #000; /* черный текст */
-  font-weight: 700;
+  margin: 100px 0 0;
   font-size: 40px;
-  line-height: 100%;
+  font-weight: 700;
+  line-height: 1;
   text-transform: uppercase;
-  white-space: nowrap;
-  padding-bottom: 107px;
+
+
 }
 .about__text {
+  width: 693px;
   display: flex;
   flex-direction: column;
-  gap: 24px;
-  text-align: justify;
-  width: 693px;
-  height: 312px;
-  background-size: cover;
-  background-position: center right;
-  padding-top: 100px;
+  gap: 30px;
+  font-size: 20px;
+  line-height: 24px;
+  text-align: left;
 
 }
 .footer {
   display: grid; /* Включаем Grid */
   grid-template-columns: 1fr 1fr 1fr; /* Три колонки равной ширины */
   gap: 30px; /* Отступ между колонками */
-  padding-bottom:  82px;
+
   padding-left: 50px;
   padding-right: 50px;
+
 }
 
 .footer__address {
@@ -308,10 +296,7 @@
   flex-direction: column;
   margin: 0;
   padding: 0;
-  line-height: 24.3px;
-  width: 264.57px;
-  height: 98px;
-  left: 50px;
+  line-height: 1.35;
   font-style: normal;
 }
 
@@ -320,10 +305,7 @@
   padding: 0;
   margin: 0;
   display: flex;
-  width: 163.9px;
-  height: 64px;
   padding-top: 1px;
-  left: 468.6px;
   flex-direction: column; /* ссылки друг под другом */
   align-items: center; /* по центру */
 }
@@ -336,10 +318,7 @@
   margin: 0;
   padding: 0;
   display: flex;
-  width: 240px;
-  height: 48px;
   padding-top: 1px;
-  left: 810px;
   gap: 48px; /* расстояние между иконками */
   justify-self: end; /* прижать весь блок к правому краю */
 }
