@@ -284,10 +284,9 @@ text-align: left;
   display: grid; /* Включаем Grid */
   grid-template-columns: 1fr 1fr 1fr; /* Три колонки равной ширины */
   gap: 30px; /* Отступ между колонками */
-
   padding-left: 50px;
   padding-right: 50px;
-
+  padding-bottom: 82px;
 }
 
 .footer__address {
