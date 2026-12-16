@@ -190,7 +190,7 @@ text-align: left;
 
 .lots__card-list-item {
   width: 334px;
-  min-height: 596px;
+  height: 596px;
 }
 .card-link {
   height: 100%;
