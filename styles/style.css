@@ -1,4 +1,3 @@
-
 .header {
   display: grid;
   grid-template-columns: 1fr min-content 1fr;
@@ -11,14 +10,11 @@
 
 .header__nav {
   justify-self: start;
-  padding-top: 41px;
-  padding-bottom: 42px;
-  padding-right: 36.52px;
 }
 
 .header__links-list {
   display: flex;
-  gap: 13px;
+  gap: 14px;
   list-style: circle;
   padding: 0;
   margin: 0;
@@ -27,6 +23,7 @@
 .header__links-list-item {
   display: flex;
   align-items: center;
+  font-size: 18px;
 }
 
 .header__links-list-item:not(:first-child)::before {
@@ -42,6 +39,11 @@
   text-decoration: none;
 }
 
+.header__link {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .header__logo {
   display: block;
   width: 148px;
@@ -54,17 +56,11 @@
 }
 
 .header__address {
+  max-width: 240px;
   justify-self: end;
-  width: 240px;
-  height: 98px;
-  top: 95px;
-  left: 810px;
-  border: 1px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
   font-style: normal;
-  align-self: start;
+  font-size: 18px;
+  line-height: 24px;
 }
 
 .cover {
@@ -72,14 +68,12 @@
   min-height: 757px;
   background-image: url("../images/cover.jpg");
   background-size: cover;
-  background-position:  center;
+  background-position: center;
   margin-bottom: 180px;
   display: flex;
   flex-direction: column;
   justify-content: space-between; /* заголовок вверх, описание вниз */
-  padding: 50px 50px; /* отступы под макет */      /* Чтобы слова не переносились внутри себя */
-
-
+  padding: 165px 50px 50px; /* отступы под макет */
 }
 .overlay {
   position: absolute; /* накладывается поверх родителя */
@@ -92,21 +86,19 @@
 }
 .cover__title {
   display: flex;
-  flex-direction: column;      /* Слова друг под другом */
-  align-items: stretch;        /* Растягиваем все строки на всю ширину */
-  gap: 20px;                   /* Расстояние между словами (вместо margin) */
+  flex-direction: column;
+  align-items: stretch; /* Растягиваем все строки на всю ширину */
+  gap: 20px; /* Расстояние между словами (вместо margin) */
   z-index: 2;
-  color: #ffffff;              /* Цвет задаем родителю, чтобы не дублировать */
+  color: #ffffff; /* Цвет задаем родителю, чтобы не дублировать */
   text-transform: uppercase;
-  font-family: 'Raleway', sans-serif;
+  font-family: "Raleway", sans-serif;
   font-weight: 700;
   font-size: 100px;
-  line-height: 1;
+  line-height: 1.15;
   letter-spacing: 0.3em;
-  white-space: nowrap;
-padding: 165px 50px 50px; /* отступы под макет */      /* Чтобы слова не переносились внутри себя */
+  white-space: nowrap; /* Чтобы слова не переносились внутри себя */
 }
-
 
 .title-part {
   width: 100%;
@@ -114,50 +106,52 @@ padding: 165px 50px 50px; /* отступы под макет */      /* Что�
 }
 
 .title-part_left {
-text-align: left;
+  text-align: left;
 }
 
 .title-part_center {
   text-align: center;
-  }
+  padding-left: 25px;
+}
 
 .title-part_right {
   text-align: right;
+  padding-left: 613px;
 }
 
 .cover__description {
-  display: flex;           /* Включаем гибкое расположение */
+  display: flex; /* Включаем гибкое расположение */
   align-items: center;
-  justify-content: space-between; /* Задаем расстояние между текстом и кнопкой */
+  justify-content: space-between;
   width: 100%;
   position: relative;
   z-index: 2;
-
 }
 
 .cover__description-text {
   font-size: 22px;
   font-weight: 400;
-  line-height: 1.3;
+  line-height: 28px;
   color: #ffffff;
   margin: 0;
   text-transform: uppercase; /* заглавные буквы */
   white-space: nowrap;
-
-
-
+  letter-spacing: normal;
+  word-spacing: 19px;
 }
 
 .bet-button {
   border: 1px solid #ffffff;
   background: transparent;
   color: #ffffff;
-  padding: 12px 24px;
+  font-weight: 500;
+  padding: 16px 32px 11px 31px;
   font-size: 22px;
   text-transform: uppercase;
   cursor: pointer;
+  line-height: 1;
+  letter-spacing: normal;
 }
-
 
 .card {
   justify-content: space-between;
@@ -165,16 +159,15 @@ text-align: left;
   flex-direction: column;
   height: 100%;
   position: relative;
-  background-position: center;
-  background-size: cover;
 }
 .card__title {
   margin: 0;
-  padding: 50px 40px;
+  padding: 48px 40px 0;
   color: #ffffff; /* белый текст */
   font-weight: 700;
   font-size: 22px;
   line-height: 120%;
+  letter-spacing: normal;
   z-index: 2;
   position: relative;
   text-decoration: underline;
@@ -185,13 +178,16 @@ text-align: left;
   position: relative;
   z-index: 2;
   margin: 0;
-  padding: 0 40px 50px;
+  padding: 0 40px 48px;
   color: #ffffff; /* белый текст */
   font-size: 20px;
+  letter-spacing: normal;
+  line-height: 120%;
+  font-weight: 400;
 }
 
 .lots__card-list {
-   padding: 0;
+  padding: 0;
   list-style: none;
   display: flex;
   gap: 25px;
@@ -211,16 +207,26 @@ text-align: left;
 
 .card_type_film {
   background-image: url("../images/card-lot-01.jpg");
-
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  position: relative;
 }
 
 .card_type_book {
   background-image: url("../images/card-lot-02.jpg");
-
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  position: relative;
 }
 
 .card_type_picture {
   background-image: url("../images/card-lot-03.jpg");
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  position: relative;
 }
 
 .lots {
@@ -232,33 +238,37 @@ text-align: left;
 .lots__heading {
   font-size: 40px;
   font-weight: 700;
-  padding-bottom: 27px;
+  margin-bottom: 27px;
   margin-left: 40px;
 }
 .lots__look-more-link {
   display: block; /* чтобы был отступ сверху и ссылка была на новой строке */
-  margin-top: 30px; /* отступ от карточек */
+  margin-top: 33px; /* отступ от карточек */
   font-size: 20px;
   text-decoration: underline;
   color: #000;
-  margin-left: 40px;
+  padding-left: 40px;
+  line-height: normal;
 }
 
 .about {
   display: grid;
   grid-template-columns: 334px 1fr;
   gap: 25px;
-  margin: 120px 24px 180px 24px;
+  align-items: start;
+  margin: 120px 24px 180px;
 }
 
-.about-column--left {
-  width: 240px; /* фиксированная ширина */
-  height: 240px; /* фиксированная высота (равна ширине) */
-  display: flex; /* для центрирования */
-  align-items: center; /* вертикальное выравнивание */
-  justify-content: center; /* горизонтальное выравнивание */
-  background-color: #000; /* чёрный фон */
-  border-radius: 50%; /* делает контейнер круглым */
+.about__logo {
+  display: flex; /* центрируем картинку внутри круга */
+  align-items: center;
+  justify-content: center;
+  width: 240px;
+  height: 240px;
+  margin: 0 auto; /* центрируем круг в колонке 334px */
+  background-color: #000;
+  border-radius: 50%;
+  margin-top: 35px;
 }
 
 .about__logo-image {
@@ -266,38 +276,33 @@ text-align: left;
   height: 114px;
 }
 
-.about-column--right {
-  display: flex;
-  flex-direction: column;    /* заголовок сверху, текст под ним */
-  gap: 100px;                /* зазор между заголовком и текстом */
-}
-
 .about__title {
-  margin: 100px 0 0;
+  margin: 133px 0 0;
   font-size: 40px;
   font-weight: 700;
   line-height: 1;
   text-transform: uppercase;
-
-
 }
+
 .about__text {
-  width: 693px;
+  margin-top: 106px; /* зазор между заголовком и текстом */
   display: flex;
   flex-direction: column;
-  gap: 30px;
+  gap: 24px; /* зазор между параграфами */
   font-size: 20px;
   line-height: 24px;
-  text-align: left;
-
+  padding-right: 5px;
 }
+
 .footer {
   display: grid; /* Включаем Grid */
   grid-template-columns: 1fr 1fr 1fr; /* Три колонки равной ширины */
+  align-items: start;
   gap: 30px; /* Отступ между колонками */
   padding-left: 50px;
   padding-right: 50px;
   padding-bottom: 82px;
+  font-size: 18px;
 }
 
 .footer__address {
@@ -306,7 +311,7 @@ text-align: left;
   flex-direction: column;
   margin: 0;
   padding: 0;
-  line-height: 1.35;
+  line-height: 24px;
   font-style: normal;
 }
 
@@ -315,7 +320,6 @@ text-align: left;
   padding: 0;
   margin: 0;
   display: flex;
-  padding-top: 1px;
   flex-direction: column; /* ссылки друг под другом */
   align-items: center; /* по центру */
 }
@@ -328,7 +332,6 @@ text-align: left;
   margin: 0;
   padding: 0;
   display: flex;
-  padding-top: 1px;
   gap: 48px; /* расстояние между иконками */
   justify-self: end; /* прижать весь блок к правому краю */
 }
