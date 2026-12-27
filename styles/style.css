@@ -35,13 +35,13 @@
   margin-right: 13px;
 }
 
-.header__link_active {
-  text-decoration: none;
-}
-
 .header__link {
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+.header__link_active {
+  text-decoration: none;
 }
 
 .header__logo {
@@ -55,12 +55,15 @@
   height: 105px;
 }
 
-.header__address {
-  max-width: 240px;
-  justify-self: end;
+.address {
   font-style: normal;
   font-size: 18px;
   line-height: 24px;
+}
+
+.header__address {
+  max-width: 240px;      /* уникально для шапки */
+  justify-self: end;     /* уникально для шапки */
 }
 
 .cover {
@@ -74,7 +77,9 @@
   flex-direction: column;
   justify-content: space-between; /* заголовок вверх, описание вниз */
   padding: 165px 50px 50px; /* отступы под макет */
+  z-index: 1;
 }
+
 .overlay {
   position: absolute; /* накладывается поверх родителя */
   top: 0;
@@ -82,14 +87,14 @@
   width: 100%;
   height: 100%;
   background-color: rgba(0, 0, 0, 0.5); /* чёрный, 50 % прозрачности */
-  z-index: 1; /* лежит под контентом, но поверх фона */
+  z-index: -1; /* лежит под контентом, но поверх фона */
 }
+
 .cover__title {
   display: flex;
   flex-direction: column;
   align-items: stretch; /* Растягиваем все строки на всю ширину */
   gap: 20px; /* Расстояние между словами (вместо margin) */
-  z-index: 2;
   color: #ffffff; /* Цвет задаем родителю, чтобы не дублировать */
   text-transform: uppercase;
   font-family: "Raleway", sans-serif;
@@ -125,7 +130,6 @@
   justify-content: space-between;
   width: 100%;
   position: relative;
-  z-index: 2;
 }
 
 .cover__description-text {
@@ -144,7 +148,7 @@
   border: 1px solid #ffffff;
   background: transparent;
   color: #ffffff;
-  font-weight: 500;
+  font-weight: 400;
   padding: 16px 32px 11px 31px;
   font-size: 22px;
   text-transform: uppercase;
@@ -159,7 +163,11 @@
   flex-direction: column;
   height: 100%;
   position: relative;
+  z-index: 1;
+  background-position: center;
+  background-size: cover;
 }
+
 .card__title {
   margin: 0;
   padding: 48px 40px 0;
@@ -168,7 +176,6 @@
   font-size: 22px;
   line-height: 120%;
   letter-spacing: normal;
-  z-index: 2;
   position: relative;
   text-decoration: underline;
   text-transform: uppercase;
@@ -176,7 +183,6 @@
 
 .card__text {
   position: relative;
-  z-index: 2;
   margin: 0;
   padding: 0 40px 48px;
   color: #ffffff; /* белый текст */
@@ -197,8 +203,9 @@
 
 .lots__card-list-item {
   width: 334px;
-  height: 596px;
+  min-height: 596px;
 }
+
 .card-link {
   height: 100%;
   display: block;
@@ -207,26 +214,14 @@
 
 .card_type_film {
   background-image: url("../images/card-lot-01.jpg");
-  height: 100%;
-  background-position: center;
-  background-size: cover;
-  position: relative;
 }
 
 .card_type_book {
   background-image: url("../images/card-lot-02.jpg");
-  height: 100%;
-  background-position: center;
-  background-size: cover;
-  position: relative;
 }
 
 .card_type_picture {
   background-image: url("../images/card-lot-03.jpg");
-  height: 100%;
-  background-position: center;
-  background-size: cover;
-  position: relative;
 }
 
 .lots {
@@ -240,7 +235,9 @@
   font-weight: 700;
   margin-bottom: 27px;
   margin-left: 40px;
+  text-transform: uppercase;
 }
+
 .lots__look-more-link {
   display: block; /* чтобы был отступ сверху и ссылка была на новой строке */
   margin-top: 33px; /* отступ от карточек */
@@ -311,8 +308,6 @@
   flex-direction: column;
   margin: 0;
   padding: 0;
-  line-height: 24px;
-  font-style: normal;
 }
 
 .footer__menu-list {
@@ -327,6 +322,7 @@
 .footer__menu-link_active {
   text-decoration: none;
 }
+
 .footer__social-list {
   list-style: none;
   margin: 0;
@@ -334,4 +330,16 @@
   display: flex;
   gap: 48px; /* расстояние между иконками */
   justify-self: end; /* прижать весь блок к правому краю */
+}
+
+.footer__social-icon {
+  display: block;
+  width: 48px;
+  height: 48px;
+}
+
+.footer__social-icon img {
+  width: 100%;
+  height: 100%;
+  display: block;
 }
